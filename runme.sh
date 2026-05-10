@@ -6,9 +6,9 @@ pkill -f myinit 2>/dev/null
 sleep 1
 
 cat > /tmp/myinit.conf << EOF
-/home/maks/my_project/test1 /dev/null /tmp/test1.out
-/home/maks/my_project/test2 /dev/null /tmp/test2.out
-/home/maks/my_project/test3 /dev/null /tmp/test3.out
+$(pwd)/test1 /dev/null /tmp/test1.out
+$(pwd)/test2 /dev/null /tmp/test2.out
+$(pwd)/test3 /dev/null /tmp/test3.out
 EOF
 
 echo "1. Starting myinit..."
